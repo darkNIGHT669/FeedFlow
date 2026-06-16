@@ -1,0 +1,12 @@
+{
+  "name": "feedflow-automation",
+  "version": "1.0.0",
+  "description": "Local Instagram feed training driver using Playwright session cookie injection.",
+  "main": "instagram_driver.js",
+  "scripts": {
+    "start": "node instagram_driver.js"
+  },
+  "dependencies": {
+    "playwright": "^1.44.0"
+  }
+}
